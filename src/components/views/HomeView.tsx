@@ -69,7 +69,7 @@ export default function HomeView({ lang }: { lang: Lang }) {
                     )}
                     <div className="relative mt-auto pt-8">
                       <div className="mb-2 flex justify-between font-mono text-xs text-muted">
-                        <span>{t("Progreso del partido", lang)}</span>
+                        <span>{t("Progreso", lang)}</span>
                         <span>{project.progress}%</span>
                       </div>
                       <div className="h-2 overflow-hidden rounded-full bg-surface-2">
@@ -98,7 +98,7 @@ export default function HomeView({ lang }: { lang: Lang }) {
         <div className="mx-auto max-w-6xl">
           <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
             <SectionHeading
-              eyebrow={t("Training log", lang)}
+              eyebrow={t("Blog", lang)}
               title={t("Lo último", lang)}
               accent={t("del blog.", lang)}
               intro={t("Notas de aprendizaje, apuntes técnicos y reflexiones sobre mi camino profesional.", lang)}

@@ -14,7 +14,7 @@ export default async function BlogIndex({
     <main className="relative min-h-screen px-5 pb-16 pt-32 sm:px-8">
 
       <div className="mx-auto max-w-4xl">
-        <PageHeader eyebrow="Training log" title="Blog," accent="mis apuntes.">
+        <PageHeader eyebrow="Notas" title="Blog," accent="mis apuntes.">
           Mis notas en el camino a aprender conceptos nuevos. Hoy estoy en la
           ruta de <span className="mark font-semibold text-ink">Learn to Cloud</span>, pero también escribo sobre
           otras cosas que me parezcan interesantes.

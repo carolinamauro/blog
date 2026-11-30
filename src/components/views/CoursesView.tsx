@@ -11,7 +11,7 @@ export default function CoursesView({ lang }: { lang: Lang }) {
     <main className="relative min-h-screen px-5 pb-24 pt-32 text-ink sm:px-8">
       <div className="mx-auto max-w-6xl">
         <PageHeader eyebrow={t("Aprendizaje continuo", lang)} title={t("Cursos y", lang)} accent={t("certificaciones", lang)}>
-          {t("Soy un poco inquieta, asi que después de recibirme (y tomarme unos meses de relax) comenzó mi camino de autodescubrimiento profesional. En la informatica es imposible aburrirse, hay muchisimas ramas nuevas que podemos explorar. Por eso, me encuentro en la búsqueda de aquello que despierte ese 'bichito' que te haga querer quedarte un ratito más en la compu.", lang)}
+          {t("Soy un poco inquieta, así que después de recibirme (y tomarme unos meses de relax) comenzó mi camino de autodescubrimiento profesional. En la informática es imposible aburrirse, hay muchísimas ramas nuevas que podemos explorar. Por eso, me encuentro en la búsqueda de aquello que despierte ese 'bichito' que te haga querer quedarte un ratito más en la compu.", lang)}
         </PageHeader>
 
         <section className="mt-16" aria-labelledby="completed-title">

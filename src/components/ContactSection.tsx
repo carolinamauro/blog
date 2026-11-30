@@ -120,7 +120,7 @@ export default function ContactSection({ lang }: { lang: Lang }) {
               {t("Contacto", lang)}
             </p>
             <h2 className="mt-4 font-display text-5xl font-extrabold leading-[0.92] tracking-[-0.03em] sm:text-7xl">
-              {t("¿Peloteamos?", lang)}
+              {t("¿Hablamos?", lang)}
             </h2>
             <p className="mt-6 max-w-md text-lg leading-8 text-white/80">
               {t("Estoy abierta a nuevas oportunidades, colaboraciones, charlas de IA y cloud… o a un partido de dobles. Escribime por el medio que prefieras.", lang)}
