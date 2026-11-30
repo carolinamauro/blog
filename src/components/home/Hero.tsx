@@ -10,7 +10,7 @@ const ROLES = [
   "Software Engineer @ Innovid",
   "Ingeniera en Informática",
   "Ayudante de cátedra en FIUBA",
-  "No sé lo que es estar quieta",
+  "Siempre aprendiendo algo nuevo",
 ];
 
 function useBuenosAiresTime() {
@@ -62,6 +62,7 @@ const stickers = [
   { label: "🤖 IA", pos: "right-[-8%] top-[52%]", rot: -4, delay: 0.8 },
   { label: "🏃‍♀️ Hyrox", pos: "left-[-10%] bottom-[18%]", rot: 5, delay: 0.95 },
   { label: "👩‍🏫 FIUBA", pos: "right-[6%] bottom-[2%]", rot: -6, delay: 1.1 },
+  { label: "📚 Libros", pos: "left-[-8%] top-[46%]", rot: 4, delay: 1.25 },
 ];
 
 export default function Hero({ lang }: { lang: Lang }) {
@@ -146,7 +147,7 @@ export default function Hero({ lang }: { lang: Lang }) {
           </motion.p>
 
           <motion.p {...fade(0.38)} className="mt-5 max-w-lg text-lg leading-8 text-muted">
-            {t("Resuelvo problemas con pensamiento lateral, enseño en la facu y ahora me estoy metiendo de lleno en IA y cloud. Fuera de la compu: tenis, pádel, Hyrox y cualquier plan al aire libre.", lang)}
+            {t("Me gusta resolver problemas, enseño en la facultad y ahora me estoy metiendo de lleno en IA y cloud. Fuera de mi vida profesional: tenis, pádel, Hyrox, leer, intentando aprender a tocar el piano y cualquier plan al aire libre.", lang)}
           </motion.p>
 
           <motion.div {...fade(0.46)} className="relative mt-9 flex flex-wrap items-center gap-3">
@@ -155,7 +156,7 @@ export default function Hero({ lang }: { lang: Lang }) {
               onClick={serve}
               className="group relative inline-flex items-center gap-2 rounded-full bg-ball px-7 py-3.5 text-sm font-bold text-ball-ink shadow-[0_10px_30px_-10px_var(--ball)] transition hover:-translate-y-0.5"
             >
-              {t("Sacar", lang)} 🎾
+              {t("Conocerme", lang)} 🎾
               <span aria-hidden className="transition-transform group-hover:translate-x-1">→</span>
             </button>
             <a

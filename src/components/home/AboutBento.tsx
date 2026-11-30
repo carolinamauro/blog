@@ -53,7 +53,7 @@ const languages = [
 const sports = [
   { icon: "🎾", name: "Tenis", note: "desde chica · 1x semana" },
   { icon: "🏓", name: "Pádel", note: "siempre que se arma" },
-  { icon: "🏋️‍♀️", name: "Hyrox", note: "sufrir con estilo" },
+  { icon: "🏋️‍♀️", name: "Hyrox", note: "entrenamiento funcional y running" },
   { icon: "🏃‍♀️", name: "Running", note: "para despejar" },
 ];
 
@@ -107,7 +107,7 @@ export default function AboutBento({ lang }: { lang: Lang }) {
             </div>
             <p className="mt-4 font-display text-2xl font-extrabold leading-tight">
               {t("Profundizando en", lang)} <span className="mark">{t("IA", lang)}</span> {t("y", lang)}{" "}
-              <span className="mark">AWS / Data</span>
+              <span className="mark">AWS</span>
             </p>
             <p className="mt-3 text-sm leading-6 text-muted">
               {t("Quiero entender cloud a fondo y la IA me parece fascinante para seguir aprendiendo.", lang)}
@@ -159,15 +159,6 @@ export default function AboutBento({ lang }: { lang: Lang }) {
               <div className="flex items-center justify-between text-xs font-semibold">
                 <span>🏆 {t("Jugar un torneo", lang)}</span>
                 <span className="font-mono text-muted">{t("algún día…", lang)}</span>
-              </div>
-              <div className="mt-2 h-2 overflow-hidden rounded-full bg-surface-2">
-                <motion.div
-                  className="h-full rounded-full bg-[repeating-linear-gradient(45deg,var(--clay)_0_8px,color-mix(in_oklab,var(--clay)_60%,transparent)_8px_16px)]"
-                  initial={{ width: 0 }}
-                  whileInView={{ width: "62%" }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 1.4, ease: "easeOut" }}
-                />
               </div>
             </div>
           </Tile>
@@ -222,19 +213,19 @@ export default function AboutBento({ lang }: { lang: Lang }) {
           <Tile className="sm:col-span-2 lg:col-span-2" delay={0.15}>
             <div className="flex h-full flex-col justify-between rounded-2xl">
               <div>
-                <Label>{t("Modo social", lang)}</Label>
+                <Label>{t("Fuera del trabajo", lang)}</Label>
                 <p className="mt-4 font-display text-2xl font-extrabold leading-tight">
-                  {t("Si hay plan, me sumo.", lang)} <span aria-hidden>🙌</span>
+                  {t("Me encanta conocer gente.", lang)} <span aria-hidden>🙌</span>
                 </p>
                 <p className="mt-2 text-sm leading-6 text-muted">
-                  {t("Me encanta conocer gente: un café, un after o un partido de dobles.", lang)}
+                  {t("Un café, un after o un partido de dobles.", lang)}
                 </p>
               </div>
               <a
                 href="#contact"
                 className="mt-5 inline-flex w-fit items-center gap-2 rounded-full bg-ink px-4 py-2 text-sm font-bold text-bg transition hover:-translate-y-0.5"
               >
-                {t("Armemos algo", lang)} →
+                {t("Escribime", lang)} →
               </a>
             </div>
           </Tile>

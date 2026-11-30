@@ -72,9 +72,9 @@ export default function TechStackShowcase({ lang }: { lang: Lang }) {
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <SectionHeading
           eyebrow="Tech stack"
-          title={t("Mi bolso", lang)}
-          accent={t("de raquetas.", lang)}
-          intro={t("Las herramientas que llevo a cada partido. Algunas las uso todos los días, otras las saco para ocasiones especiales.", lang)}
+          title={t("Mis", lang)}
+          accent={t("herramientas.", lang)}
+          intro={t("Las tecnologías que uso, algunas a diario y otras de vez en cuando.", lang)}
         />
 
         <div role="tablist" aria-label={t("Categorías", lang)} className="mb-8 flex flex-wrap gap-2">

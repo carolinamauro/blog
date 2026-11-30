@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <p className="font-display text-2xl font-extrabold text-ink">
-            Game, set &amp; match 🎾
+            ¡Gracias por leer!
           </p>
           <p className="mt-1 text-sm text-muted">
             Terminaste el post. Tengo mucho más para contar — pasate por el blog.

@@ -32,7 +32,7 @@ const events: TimelineEvent[] = [
     id: "brosoft",
     year: "2022",
     title: "BROSOFT",
-    subtitle: "Frontend Developer · TurismoCity",
+    subtitle: "Software Developer · TurismoCity",
     type: "work",
     description:
       "Empecé desarrollando la app móvil de TurismoCity en React Native. En 2025 pasé al equipo web (Vue + Nuxt), donde desarrollé funcionalidades de la vertical de paquetes en frontend y backend con Node.js. Estuve hasta septiembre de 2026.",
@@ -100,7 +100,7 @@ const TYPE_STYLE: Record<EventType, { label: string; dot: string; chip: string }
   project:   { label: "Proyecto",  dot: "bg-sky-400", chip: "text-sky-600 dark:text-sky-300 border-sky-400/30 bg-sky-400/10" },
 };
 
-function TimelineItem({ event, index, lang }: { event: TimelineEvent; index: number; lang: Lang }) {
+function TimelineItem({ event, lang }: { event: TimelineEvent; lang: Lang }) {
   const ref = useRef<HTMLLIElement>(null);
   const [active, setActive] = useState(false);
 
@@ -127,11 +127,8 @@ function TimelineItem({ event, index, lang }: { event: TimelineEvent; index: num
         }`}
       />
 
-      {/* Set + year */}
+      {/* Year */}
       <div className="md:pt-5 md:text-right">
-        <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.25em] text-faint">
-          Set {String(index + 1).padStart(2, "0")}
-        </p>
         <p
           className={`font-display text-4xl font-extrabold tracking-tight transition-colors duration-500 ${
             active ? "text-ink" : "text-faint"
@@ -154,7 +151,7 @@ function TimelineItem({ event, index, lang }: { event: TimelineEvent; index: num
           {event.ongoing && (
             <span className="inline-flex items-center gap-1.5 rounded-full bg-ink px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-bg">
               <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#ff4d4d]" />
-              {t("En juego", lang)}
+              {t("Actualidad", lang)}
             </span>
           )}
         </div>
@@ -177,9 +174,9 @@ export default function ProfessionalStoryTimeline({ lang }: { lang: Lang }) {
       <div className="mx-auto max-w-5xl">
         <SectionHeading
           eyebrow={t("Mi carrera", lang)}
-          title={t("Set por set,", lang)}
-          accent={t("punto por punto.", lang)}
-          intro={t("Educación, trabajo, docencia y proyectos: el partido que vengo jugando desde 2020.", lang)}
+          title={t("Mi recorrido,", lang)}
+          accent={t("paso a paso.", lang)}
+          intro={t("Educación, trabajo, docencia y proyectos: mi camino desde 2020.", lang)}
         />
 
         <ol className="relative space-y-10">
@@ -188,8 +185,8 @@ export default function ProfessionalStoryTimeline({ lang }: { lang: Lang }) {
             aria-hidden
             className="absolute bottom-0 left-[10px] top-0 w-0.5 bg-line md:left-[calc(9rem+1.25rem-1px)]"
           />
-          {events.map((event, i) => (
-            <TimelineItem key={event.id} event={event} index={i} lang={lang} />
+          {events.map((event) => (
+            <TimelineItem key={event.id} event={event} lang={lang} />
           ))}
         </ol>
       </div>

@@ -79,7 +79,7 @@ export default function CommandPalette({ posts }: { posts: PostLite[] }) {
       { id: "blog", group: nav, label: "Blog", icon: "📝", run: go("/blog") },
       { id: "s-about", group: sections, label: t("Sobre mí", lang), icon: "👋", run: section("about") },
       { id: "s-story", group: sections, label: t("Mi carrera", lang), icon: "🏆", run: section("story") },
-      { id: "s-stack", group: sections, label: t("Mi bolso de raquetas", lang), icon: "🎒", run: section("stack") },
+      { id: "s-stack", group: sections, label: t("Mis herramientas", lang), icon: "🎒", run: section("stack") },
       { id: "s-contact", group: sections, label: t("Contacto", lang), icon: "📬", run: section("contact") },
       { id: "a-light", group: actions, label: t("Tema claro", lang), icon: "☀️", run: () => { setTheme("light"); setOpen(false); } },
       { id: "a-dark", group: actions, label: t("Tema oscuro", lang), icon: "🌙", run: () => { setTheme("dark"); setOpen(false); } },

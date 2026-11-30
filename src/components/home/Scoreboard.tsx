@@ -42,7 +42,7 @@ export default function Scoreboard({
         <div className="flex items-center justify-between border-b border-white/10 px-6 py-3 font-mono text-[11px] uppercase tracking-[0.25em] text-white/60">
           <span>Caro Mauro · Live</span>
           <span className="flex items-center gap-2">
-            <span className="h-2 w-2 animate-pulse rounded-full bg-[#ff4d4d]" /> {t("En juego", lang)}
+            <span className="h-2 w-2 animate-pulse rounded-full bg-[#ff4d4d]" /> {t("Actualidad", lang)}
           </span>
         </div>
         <dl className="grid grid-cols-2 divide-white/10 sm:grid-cols-3 lg:grid-cols-5 lg:divide-x">
