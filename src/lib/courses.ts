@@ -37,6 +37,7 @@ export const courses: Course[] = [
     description: "Profundizar en arquitectura cloud, servicios fundamentales de AWS y buenas prácticas para construir soluciones escalables.",
     topics: ["Arquitectura cloud", "Servicios de AWS"],
     date: "1 de septiembre de 2026",
-    status: "studying",
+    status: "completed",
+    certificate: "/certificates/certificado_validado_con_blockchain.pdf",
   },
 ];
