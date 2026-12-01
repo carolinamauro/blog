@@ -60,7 +60,7 @@ export default function CoursesView({ lang }: { lang: Lang }) {
           </div>
         </section>
 
-        <section className="mt-20" aria-labelledby="studying-title">
+        {studying && studying.length > 0 && ( <section className="mt-20" aria-labelledby="studying-title" >
           <div className="mb-7 flex items-center gap-4">
             <h2 id="studying-title" className="font-display text-3xl font-extrabold tracking-tight">{t("Aprendiendo ahora", lang)}</h2>
             <span className="h-px flex-1 bg-line" />
@@ -80,7 +80,7 @@ export default function CoursesView({ lang }: { lang: Lang }) {
               </article>
             ))}
           </div>
-        </section>
+        </section> )}
 
         {upcoming && upcoming.length > 0 && (
         <section className="mt-20" aria-labelledby="upcoming-title">
