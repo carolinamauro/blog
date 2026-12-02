@@ -23,7 +23,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     slug: "blog",
-    title: "Personal Blog & Portfolio",
+    title: "Blog personal y portfolio",
     tagline: "Este mismo sitio — mi espacio en internet.",
     description:
       "Portfolio y blog técnico para documentar aprendizaje, stack y proyectos.",
@@ -33,8 +33,9 @@ export const projects: Project[] = [
     stack: ["Next.js 16", "TypeScript", "Tailwind CSS", "MDX", "Vercel"],
     highlights: [
       "Blog con categorías y filtros",
+      "Buscador rápido y tema claro/oscuro",
       "Timeline profesional interactiva",
-      "Animaciones espaciales con Canvas",
+      "Diseño inspirado en el tenis, con mini juego incluido",
       "Posts en MDX con frontmatter",
     ],
     sections: [
@@ -46,12 +47,12 @@ export const projects: Project[] = [
       {
         title: "Decisiones técnicas",
         content:
-          "Elegí Next.js por el App Router y el soporte nativo de MDX para el blog. Tailwind para el CSS porque me permite iterar muy rápido en el diseño. Las animaciones del fondo (starfield, nebulas) las hice con Canvas API y CSS keyframes puras para no agregar dependencias innecesarias.",
+          "Elegí Next.js por el App Router y el soporte nativo de MDX para el blog. Tailwind para el CSS porque me permite iterar muy rápido en el diseño. El diseño está inspirado en el tenis: las animaciones usan Motion y CSS, y el mini juego está hecho con Canvas API.",
       },
       {
         title: "Qué falta",
         content:
-          "Quiero agregar un sistema de búsqueda en el blog, mejorar el SEO con metadatos dinámicos por post, y eventualmente agregar una sección de notas cortas (TILs). También quiero seguir refinando el diseño espacial.",
+          "Quiero mejorar el SEO con metadatos dinámicos por post y eventualmente agregar una sección de notas cortas (TILs). También quiero seguir refinando el diseño.",
       },
     ],
     links: [
