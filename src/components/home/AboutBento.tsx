@@ -50,17 +50,17 @@ const languages = [
   { flag: "🇩🇪", name: "Alemán", level: "B2", pct: 75 },
 ];
 
-const sports = [
-  { icon: "🎾", name: "Tenis", note: "desde chica · 1x semana" },
-  { icon: "🏓", name: "Pádel", note: "siempre que se arma" },
-  { icon: "🏋️‍♀️", name: "Hyrox", note: "entrenamiento funcional y running" },
-  { icon: "🏃‍♀️", name: "Running", note: "para despejar" },
+const interests = [
+  { icon: "🎾", label: "Deporte", value: "Tenis, pádel, Hyrox, running" },
+  { icon: "📚", label: "Lectura", value: "Ciencia ficción y fantasía. Mi saga favorita: Cazadores de Sombras. Ahora, Harry Potter." },
+  { icon: "💻", label: "Informática", value: "Intentando leer más sobre el tema. Acepto recomendaciones." },
+  { icon: "🎹", label: "Música", value: "Intentando aprender a tocar el piano." },
 ];
 
 const langsCode = [
   { name: "C", note: "Mi primer amor (un poco oxidada 😅)" },
-  { name: "JavaScript", note: "El de todos los días" },
   { name: "Python", note: "El que tiene todo el potencial" },
+  { name: "JavaScript", note: "No es el que más me gusta, pero es el que más conozco" },
 ];
 
 export default function AboutBento({ lang }: { lang: Lang }) {
@@ -78,15 +78,18 @@ export default function AboutBento({ lang }: { lang: Lang }) {
           <Tile className="sm:col-span-2 lg:col-span-4 lg:row-span-2">
             <Label>{t("Mi historia", lang)}</Label>
             <h3 className="mt-4 font-display text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">
-              {t("De Club Penguin y fórmulas de Excel a", lang)}{" "}
+              {t("Del CBC a", lang)}{" "}
               <span className="mark">{t("Ingeniera en Informática", lang)}</span>.
             </h3>
             <div className="mt-5 space-y-4 text-base leading-7 text-muted sm:text-lg sm:leading-8">
               <p>
-                {t("En el colegio computación siempre me resultó fácil: Excel me divertía muchísimo y las fórmulas eran como pequeños trucos para hacer cosas copadas. Tuve varias compus, jugaba al Mundo Gaturro y al Club Penguin… nada tan informático como hoy, pero la chispa ya estaba.", lang)}
+                {t("2020 fue mi último año de colegio y tenía pensado cursar 3 materias de UBA XXI para adelantar y empezar el CBC más tarde. Me anoté en Ingeniería Mecánica y terminé IPC, Sociedad y Estado y Química. Me di cuenta de que Informática era un mejor match, así que me cambié y terminé también las últimas 3 materias.", lang)}
               </p>
               <p>
-                {t("En la carrera encontré lo que más me gusta: resolver problemas, usar el pensamiento lateral y ver qué puedo crear con lo que sé — y qué me falta aprender.", lang)}
+                {t("En 2021 empecé la facultad, me sumé a una ayudantía y en 2022 ya arrancaba mi primer trabajo. Desde ahí todo pasó rapidísimo, y me di cuenta de que amo resolver problemas, quedarme pensando una solución hasta que aparece la mejor y, sobre todo, aprender cosas nuevas.", lang)}
+              </p>
+              <p>
+                {t("Hoy esa primera skill quedó medio vieja: con la IA, Claude puede resolver muchos problemas mejor que yo. Estoy volviendo a organizarme: hay tanto por aprender que a veces me sobrepasa, pero sigo en el camino de buscar lo nuevo que me mueva el piso y mandarme de lleno a explotarlo.", lang)}
               </p>
             </div>
             <p className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-ink">
@@ -146,12 +149,14 @@ export default function AboutBento({ lang }: { lang: Lang }) {
             <div aria-hidden className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-court/15" />
             <Label>{t("Fuera de la compu", lang)}</Label>
             <h3 className="mt-3 font-display text-2xl font-extrabold">{t("Siempre con una raqueta cerca", lang)}</h3>
-            <ul className="mt-5 grid grid-cols-2 gap-3">
-              {sports.map((s) => (
-                <li key={s.name} className="rounded-2xl border border-line bg-surface-2 p-3 transition group-hover:border-ink/20">
-                  <p className="text-xl" aria-hidden>{s.icon}</p>
-                  <p className="mt-1 text-sm font-bold">{t(s.name, lang)}</p>
-                  <p className="text-xs text-muted">{t(s.note, lang)}</p>
+            <ul className="mt-5 space-y-3">
+              {interests.map((i) => (
+                <li key={i.label} className="flex items-start gap-3 rounded-2xl border border-line bg-surface-2 p-3 transition group-hover:border-ink/20">
+                  <span className="text-xl" aria-hidden>{i.icon}</span>
+                  <div>
+                    <p className="text-sm font-bold">{t(i.label, lang)}</p>
+                    <p className="text-xs text-muted">{t(i.value, lang)}</p>
+                  </div>
                 </li>
               ))}
             </ul>
@@ -180,7 +185,7 @@ export default function AboutBento({ lang }: { lang: Lang }) {
           </Tile>
 
           {/* Code languages */}
-          <Tile className="lg:col-span-2" delay={0.05}>
+          <Tile className="lg:col-span-3" delay={0.05}>
             <Label>{t("Lenguajes favoritos", lang)}</Label>
             <ul className="mt-4 space-y-3">
               {langsCode.map((c, i) => (
@@ -195,22 +200,8 @@ export default function AboutBento({ lang }: { lang: Lang }) {
             </ul>
           </Tile>
 
-          {/* Vacations */}
-          <Tile className="lg:col-span-2" delay={0.1}>
-            <div
-              aria-hidden
-              className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 opacity-80"
-              style={{ background: "linear-gradient(180deg, transparent, color-mix(in oklab, #38bdf8 22%, transparent))" }}
-            />
-            <Label>{t("Vacaciones ideales", lang)}</Label>
-            <p className="relative mt-4 text-4xl tracking-widest" aria-hidden>🏖️ 🥾 🏞️</p>
-            <p className="relative mt-3 font-display text-xl font-extrabold leading-snug">
-              {t("Mucha playa, caminatas y lagos con paisajes increíbles.", lang)}
-            </p>
-          </Tile>
-
           {/* Social */}
-          <Tile className="sm:col-span-2 lg:col-span-2" delay={0.15}>
+          <Tile className="sm:col-span-2 lg:col-span-3" delay={0.15}>
             <div className="flex h-full flex-col justify-between rounded-2xl">
               <div>
                 <Label>{t("Fuera del trabajo", lang)}</Label>
