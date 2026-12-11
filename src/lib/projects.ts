@@ -22,6 +22,74 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    slug: "la-fabrica",
+    title: "La Fábrica",
+    tagline: "La app de entrenamiento de mi gimnasio, en el celu.",
+    description:
+      "Web app móvil (instalable como PWA) donde los atletas ven su plan de entrenamiento y registran sus rutinas. El coach mantiene los planes en Google Sheets y la app los lee desde ahí.",
+    status: "En progreso",
+    progress: 80,
+    period: "2026 – actualidad",
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Firebase Auth",
+      "Firestore",
+      "Google Sheets API",
+      "PWA",
+    ],
+    highlights: [
+      "Login con Google: solo entran los emails marcados ACTIVO en la hoja ATLETAS",
+      "Plan del día por bloques, con videos de ejercicios y notas",
+      "Timer de entrenamiento: AMRAP, EMOM, For Time, Tabata y Series",
+      "Registro de carga y repeticiones por serie, escrito de vuelta en las hojas",
+      "Historial con mejor carga y 1RM estimado por ejercicio",
+      "Logros: rachas, insignias y objetivos personales",
+    ],
+    sections: [
+      {
+        title: "El problema",
+        content:
+          "Todos los alumnos del coach veían su planificación en un Excel, y eso hacía muy difícil leerla con claridad: los ejercicios, las series y los descansos quedaban perdidos entre celdas. El coach ya tenía todos esos Excels integrados en una planilla master desde la que modifica cada planificación, así que el desafío era mejorar la experiencia del alumno sin cambiarle su forma de trabajar.",
+      },
+      {
+        title: "La solución",
+        content:
+          "Cuando el alumno ingresa a La Fábrica con el mail asociado a su planilla, la app carga esa planilla y se la muestra en un formato mucho más lindo, con mejor seguimiento que un Excel. El coach sigue editando como siempre y no hace falta trabajo extra por fuera. La idea es que esto escale hasta ser una aplicación donde el coach edite las planificaciones desde un panel dentro del sistema y Excel quede fuera de todo el proceso.",
+      },
+      {
+        title: "Qué es",
+        content:
+          "Cada atleta inicia sesión con Google y ve el plan del día: bloques, ejercicios, series y descansos. Puede deslizar entre días y semanas, mirar los videos de cada ejercicio y guardar notas. El coach sigue trabajando en Google Sheets, como siempre, y la app lee esos planes. Los atletas con plan personalizado además tienen una pestaña de CrossFit, armada a partir de una hoja compartida.",
+      },
+      {
+        title: "Qué construí",
+        content:
+          "Armé la base con Next.js y login con Firebase: una sesión del lado del servidor lee y escribe las hojas a través de una cuenta de servicio de Google, y la app se puede instalar en la pantalla de inicio del celular. Después sumé el timer de entrenamiento (se puede saltar entre bloques, queda anclado abajo mientras corre y pasa a pantalla completa en horizontal), el registro por serie (cada serie se tilda y se guarda sola, las repeticiones de la primera completan las demás y se puede destildar), un historial con gráfico y detalle diario, y una calculadora de cargas que da el peso a usar según el RM del atleta y el porcentaje del plan.",
+      },
+      {
+        title: "Logros e historial",
+        content:
+          "Las rachas, las insignias, los objetivos personales y una animación de celebración se guardan en Firestore. También se guardan ahí los levantamientos y resultados de WOD del plan de CrossFit compartido. Si no se configura Firestore, la app sigue funcionando: las rachas y los PRs se calculan a partir de las hojas, pero no se pueden guardar objetivos ni registrar días de CrossFit.",
+      },
+      {
+        title: "Detalles de experiencia",
+        content:
+          "Pull-to-refresh, bottom sheets que se arrastran, todos los días cargados de una sola vez para que cambiar de día sea instantáneo, y un tema de gimnasio con modo oscuro. El calentamiento queda fuera del progreso del día.",
+      },
+      {
+        title: "Un alumno nuevo, otro idioma",
+        content:
+          "Surgió un problema nuevo: empezó un alumno chino y los ejercicios estaban solo en español. Para resolverlo armé una lista de traducciones de ejercicios que la app usa para mostrárselos en su idioma. Evalué integrar un traductor automático con Firebase, pero eso generaría un costo que por ahora queremos evitar, así que lo dejo como opción para más adelante.",
+      },
+      {
+        title: "Qué falta",
+        content:
+          "Estoy sumando un glosario para buscar ejercicios y términos del entrenamiento, que todavía no está terminado.",
+      },
+    ],
+  },
+  {
     slug: "blog",
     title: "Blog personal y portfolio",
     tagline: "Este mismo sitio — mi espacio en internet.",
