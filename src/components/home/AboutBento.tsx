@@ -44,9 +44,9 @@ function Label({ children }: { children: ReactNode }) {
   return <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.2em] text-faint">{children}</p>;
 }
 
-const languages = [
+const languages: { flag: string; name: string; level: string; pct: number; note?: string }[] = [
   { flag: "🇦🇷", name: "Español", level: "Nativo", pct: 100 },
-  { flag: "🇬🇧", name: "Inglés", level: "B2", pct: 75 },
+  { flag: "🇬🇧", name: "Inglés", level: "B2", pct: 75, note: "Clases 2 veces por semana" },
   { flag: "🇩🇪", name: "Alemán", level: "B2", pct: 75 },
 ];
 
@@ -139,6 +139,7 @@ export default function AboutBento({ lang }: { lang: Lang }) {
                       transition={{ duration: 1, ease: "easeOut" }}
                     />
                   </div>
+                  {l.note && <p className="mt-1.5 text-xs text-muted">{t(l.note, lang)}</p>}
                 </li>
               ))}
             </ul>
