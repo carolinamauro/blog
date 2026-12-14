@@ -88,6 +88,10 @@ export const projects: Project[] = [
           "Estoy sumando un glosario para buscar ejercicios y términos del entrenamiento, que todavía no está terminado.",
       },
     ],
+    links: [
+      { label: "Probar demo", href: "https://la-fabrica-ruddy.vercel.app/login" },
+      { label: "GitHub", href: "https://github.com/carolinamauro/la-fabrica" },
+    ],
   },
   {
     slug: "blog",
