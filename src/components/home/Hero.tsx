@@ -110,7 +110,7 @@ export default function Hero({ lang }: { lang: Lang }) {
         style={{ background: "radial-gradient(closest-side, var(--ball), transparent 72%)" }}
       />
 
-      <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 pb-20 sm:px-8 lg:min-h-[calc(100vh-8rem)] lg:grid-cols-[1.25fr_1fr]">
+      <div className="mx-auto grid max-w-6xl grid-cols-[minmax(0,1fr)] items-center gap-12 px-8 pb-20 sm:px-20 lg:min-h-[calc(100vh-8rem)] lg:grid-cols-[1.25fr_1fr]">
         <div>
           <motion.div {...fade(0)} className="flex flex-wrap items-center gap-2">
             <span className="chip">
@@ -131,7 +131,7 @@ export default function Hero({ lang }: { lang: Lang }) {
 
           <motion.h1
             {...fade(0.18)}
-            className="font-display text-[clamp(5.5rem,20vw,12.5rem)] font-extrabold leading-[0.82] tracking-[-0.06em] text-ink"
+            className="font-display whitespace-nowrap text-[clamp(5.5rem,17vw,11rem)] font-extrabold leading-[0.82] tracking-[-0.06em] text-ink"
           >
             Caro
             <button
@@ -142,7 +142,7 @@ export default function Hero({ lang }: { lang: Lang }) {
             />
           </motion.h1>
 
-          <motion.p {...fade(0.3)} className="mt-6 font-display text-2xl font-bold text-ink sm:text-3xl">
+          <motion.p {...fade(0.3)} className="mt-6 font-display text-xl font-bold text-ink sm:text-3xl">
             <RotatingRole lang={lang} />
           </motion.p>
 
@@ -224,7 +224,7 @@ export default function Hero({ lang }: { lang: Lang }) {
 
       <a
         href="#about"
-        className="mx-auto mb-6 flex w-fit flex-col items-center gap-2 font-mono text-[11px] uppercase tracking-[0.25em] text-faint transition hover:text-ink"
+        className="mx-auto mb-16 flex w-fit flex-col items-center gap-2 font-mono text-[11px] uppercase tracking-[0.25em] text-faint transition hover:text-ink"
       >
         {t("Scroll", lang)}
         <span className="flex h-9 w-5 justify-center rounded-full border-2 border-current pt-1.5">
